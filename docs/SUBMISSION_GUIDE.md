@@ -106,9 +106,9 @@ If the tests do not pass, update your branch and push again. The autograder will
 
 ## Before Submission Checklist
 
-- [ ] I forked the correct repository
-- [ ] I worked in my own branch
-- [ ] I implemented the required methods
-- [ ] I ran `composer test` locally
-- [ ] I pushed my latest branch
-- [ ] I opened a Pull Request to `main`
+- [y] I forked the correct repository
+- [y] I worked in my own branch
+- [y] I implemented the required methods
+- [y] I ran `composer test` locally
+- [y] I pushed my latest branch
+- [y] I opened a Pull Request to `main`
